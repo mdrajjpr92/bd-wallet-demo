@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BD Wallet Admin</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f5f5fa;margin:0;padding:20px}
+header{background:#e2136e;color:white;padding:20px;border-radius:12px}
+.card{background:white;padding:18px;margin-top:15px;border-radius:12px}
+button{background:#e2136e;color:white;border:0;padding:10px 15px;border-radius:8px}
+</style>
+</head>
+<body>
+<header>
+<h2>BD Wallet Admin</h2>
+<p>ডেমো অ্যাডমিন প্যানেল</p>
+</header>
+<div class="card">
+<h3>স্বাগতম</h3>
+<p>মোট ডেমো ইউজার: 128</p>
+<p>পেন্ডিং রিকোয়েস্ট: 7</p>
+<p>ডেমো ব্যালেন্স: ৳ ১২,৫০০</p>
+</div>
+<div class="card">
+<h3>নোটিশ প্রকাশ</h3>
+<input id="notice" placeholder="নোটিশ লিখুন">
+<button onclick="publish()">প্রকাশ করুন</button>
+<p id="result"></p>
+</div>
+<div class="card">
+<p>বিকাশ • নগদ • রকেট • উপায় • মোবাইল রিচার্জ</p>
+<p>এটি শুধু ডেমো। কোনো বাস্তব টাকা লেনদেন হয় না।</p>
+</div>
+<script>
+function publish(){
+document.getElementById('result').innerText=
+'নোটিশ: '+document.getElementById('notice').value;
+}
+</script>
+</body>
+</html>
